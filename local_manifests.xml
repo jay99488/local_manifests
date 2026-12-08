@@ -2,6 +2,7 @@
 <manifest>
   <remote name="los" fetch="https://github.com/LineageOS" />
   <remote name="macan" fetch="https://github.com/EvolutionX-macan" />
+  <remote name="gapps" fetch="https://github.com/MindTheGapps" />
   
   <!-- Kernel -->
   <include name="manifests/snippets/kernel-6.12.xml" />
@@ -48,5 +49,11 @@
            name="android_hardware_oplus"
            remote="los"
            revision="lineage-24.0" />
+           
+  <!-- MindTheGapps -->
+  <project path="vendor/gapps"
+           name="vendor_gapps"
+           remote="gapps"
+           revision="cinnamonbun" />
            
 </manifest>
