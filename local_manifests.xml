@@ -1,36 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
+  <remote name="los" fetch="https://github.com/LineageOS" />
   <remote name="macan" fetch="https://github.com/EvolutionX-macan" />
-
+  
   <!-- Kernel -->
   <include name="manifests/snippets/kernel-6.12.xml" />
 
   <project path="kernel/platform/kernel-6.12/vendor/oneplus/sm8850"
            name="android_kernel_oneplus_sm8850"
-           remote="macan"
+           remote="los"
            revision="lineage-24.0" />
 
   <project path="kernel/platform/kernel-6.12/vendor/oneplus/sm8850-devicetrees"
            name="android_kernel_oneplus_sm8850-devicetrees"
-           remote="macan"
+           remote="los"
            revision="lineage-24.0" />
 
   <project path="kernel/platform/kernel-6.12/vendor/oneplus/sm8850-modules"
            name="android_kernel_oneplus_sm8850-modules"
-           remote="macan"
+           remote="los"
            revision="lineage-24.0" />
 
   <!-- OnePlus device trees -->
-  <project path="device/oneplus/macan-camera"
-           name="android_device_oneplus_macan-camera"
-           remote="macan"
-           revision="lineage-24.0" />
-
-  <project path="device/oneplus/macanc"
-           name="android_device_oneplus_macanc"
-           remote="macan"
-           revision="lineage-24.0" />
-
   <project path="device/oneplus/macan"
            name="android_device_oneplus_macan"
            remote="macan"
@@ -38,13 +29,7 @@
 
   <project path="device/oneplus/sm8850-common"
            name="android_device_oneplus_sm8850-common"
-           remote="macan"
-           revision="lineage-24.0" />
-
-  <!-- OnePlus hardware -->
-  <project path="hardware/oplus"
-           name="android_hardware_oplus"
-           remote="macan"
+           remote="los"
            revision="lineage-24.0" />
 
   <!-- OnePlus vendor -->
@@ -53,38 +38,15 @@
            remote="macan"
            revision="lineage-24.0" />
 
-  <project path="vendor/oneplus/macanc"
-           name="proprietary_vendor_oneplus_macanc"
-           remote="macan"
-           revision="lineage-24.0" />
-
-  <project path="vendor/oneplus/macan-camera"
-           name="proprietary_vendor_oneplus_macan-camera"
-           remote="macan"
-           revision="lineage-24.0" />
-
   <project path="vendor/oneplus/sm8850-common"
            name="proprietary_vendor_oneplus_sm8850-common"
            remote="macan"
            revision="lineage-24.0" />
-
-  <!-- Dolby -->
-  <project path="vendor/sony/dolby"
-           name="vendor_sony_dolby"
-           remote="macan"
-           revision="17" />
-
-  <!-- SEPolicy -->
-  <remove-project path="device/qcom/sepolicy_vndr/sm8850" />
-  <project path="device/qcom/sepolicy_vndr/sm8850"
-           name="android_device_qcom_sepolicy_vndr"
-           remote="macan"
-           revision="lineage-24.0-caf-sm8850"
-           groups="kaanapali-vendor,qcom" />
-
-  <!-- Signing keys -->
-  <project path="vendor/evolution-priv/keys"
-           name="vendor_evolution-priv_keys"
-           remote="macan"
+           
+  <!-- OnePlus hardware -->
+  <project path="hardware/oplus"
+           name="android_hardware_oplus"
+           remote="los"
            revision="lineage-24.0" />
+           
 </manifest>
