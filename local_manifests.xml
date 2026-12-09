@@ -3,6 +3,9 @@
   <remote name="los" fetch="https://github.com/LineageOS" />
   <remote name="macan" fetch="https://github.com/EvolutionX-macan" />
   <remote name="gapps" fetch="https://github.com/MindTheGapps" />
+  <remote name="muppets" fetch="https://github.com/TheMuppets" />
+  <remote name="jay" fetch="https://github.com/jay99488" />
+  <remote name="fdroid" fetch="https://gitlab.com/fdroid/" />
   
   <!-- Kernel -->
   <include name="manifests/snippets/kernel-6.12.xml" />
@@ -25,12 +28,12 @@
   <!-- OnePlus device trees -->
   <project path="device/oneplus/macan"
            name="android_device_oneplus_macan"
-           remote="macan"
+           remote="jay"
            revision="lineage-24.0" />
 
   <project path="device/oneplus/sm8850-common"
            name="android_device_oneplus_sm8850-common"
-           remote="los"
+           remote="jay"
            revision="lineage-24.0" />
 
   <!-- OnePlus vendor -->
@@ -41,7 +44,7 @@
 
   <project path="vendor/oneplus/sm8850-common"
            name="proprietary_vendor_oneplus_sm8850-common"
-           remote="macan"
+           remote="muppets"
            revision="lineage-24.0" />
            
   <!-- OnePlus hardware -->
@@ -55,5 +58,16 @@
            name="vendor_gapps"
            remote="gapps"
            revision="cinnamonbun" />
+           
+  <!-- F-Droid -->
+  <project path="vendor/F-Droid"
+           name="vendor_F-Droid"
+           remote="jay"
+           revision="main" />
+  
+  <project path="packages/apps/F-DroidPrivilegedExtension"
+           name="privileged-extension.git" 
+           remote="fdroid"
+           revision="refs/tags/0.2.14" />
            
 </manifest>
