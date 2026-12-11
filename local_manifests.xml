@@ -4,7 +4,6 @@
   <remote name="gapps" fetch="https://github.com/MindTheGapps" />
   <remote name="muppets" fetch="https://github.com/TheMuppets" />
   <remote name="jay" fetch="https://github.com/jay99488" />
-  <remote name="fdroid" fetch="https://gitlab.com/fdroid/" />
   
   <!-- Kernel -->
   <include name="manifests/snippets/kernel-6.12.xml" />
@@ -57,16 +56,5 @@
            name="vendor_gapps"
            remote="gapps"
            revision="cinnamonbun" />
-           
-  <!-- F-Droid -->
-  <project path="vendor/extra/F-Droid"
-           name="vendor_F-Droid"
-           remote="jay"
-           revision="main" />
-  
-  <project path="vendor/extra/F-DroidPrivilegedExtension"
-           name="privileged-extension.git" 
-           remote="fdroid"
-           revision="master" />
            
 </manifest>
